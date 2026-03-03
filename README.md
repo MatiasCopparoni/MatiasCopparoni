@@ -8,6 +8,15 @@ Soy un apasionado de la tecnología y el desarrollo web. Actualmente me encuentr
 
 ---
 
+📫 Conectemos
+
+📘 LinkedIn: [(https://www.linkedin.com/in/matias-copparoni-907804264/)](https://www.linkedin.com/in/matias-copparoni-907804264/)
+
+📧 Email: copparonimatias22@gmail.com
+
+📂 GitHub: https://github.com/MatiasCopparoni
+
+
 ## 🛠️ Tecnologías y herramientas
 
 Estas son las tecnologías con las que vengo trabajando:
