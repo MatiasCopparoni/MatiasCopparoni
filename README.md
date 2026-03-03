@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Matias Copparoni
 
-<!--
-**MatiasCopparoni/MatiasCopparoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desarrollador Full Stack en formación**  
+📍 Mendoza, Argentina  
+🌐 En búsqueda de oportunidades **remotas en IT**
 
-Here are some ideas to get you started:
+Soy un apasionado de la tecnología y el desarrollo web. Actualmente me encuentro formándome en **desarrollo full stack** con foco en el ecosistema **JavaScript**, construyendo proyectos con tecnologías modernas y aprendiendo constantemente para crecer como profesional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías y herramientas
+
+Estas son las tecnologías con las que vengo trabajando:
+
+```plaintext
+JavaScript | React.js | Node.js | Express.js | PostgreSQL
+HTML | CSS | Git | SQL
